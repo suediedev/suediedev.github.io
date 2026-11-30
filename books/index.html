@@ -1,10 +1,13 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" class="dark">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Books</title>
+  <title>Books: the reading shelf</title>
+  <meta name="description" content="The reading shelf: books on power, infrastructure and software freedom.">
+  <!--@head-->
   <link rel="stylesheet" href="/styles.css">
+  <noscript><link rel="stylesheet" href="/noscript.css"></noscript>
   <script type="module" src="/app.js"></script>
 </head>
 <body data-page="books">
@@ -16,6 +19,11 @@
       <a href="/contact/">Contact</a>
     </div>
   </nav>
-  <main><section class="book-shelf" data-book-shelf aria-label="Books"></section></main>
+  <main>
+    <h1 class="visually-hidden">Books</h1>
+    <section class="book-shelf" data-book-shelf aria-label="Books">
+      <!--@books-->
+    </section>
+  </main>
 </body>
 </html>

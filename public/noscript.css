@@ -1,0 +1,4 @@
+.idea-description[hidden] { display: block; }
+.idea-row .idea-title { opacity: 1; }
+.book-note { display: block; }
+.book-spine { flex-basis: calc(var(--spacing-4xl) * 4); }

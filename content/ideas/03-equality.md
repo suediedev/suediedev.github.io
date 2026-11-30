@@ -1,5 +1,7 @@
 ---
 number: "03"
-title: No one above anyone
+title: Socialism only functions when no one stands above anyone.
 ---
-I hold that socialism only functions when no one stands above anyone. I reject hierarchy that changes its language while keeping its privileges. Shared ownership without shared power is a costume; I want both to be real.
+This is not a slogan. It is a precondition. Shared ownership without shared power is a costume.
+
+The moment someone climbs, humility leaves and extravagance fills the space. Until no one stands above anyone, the project keeps failing for the same reason. I need the condition to be real before I use the name.

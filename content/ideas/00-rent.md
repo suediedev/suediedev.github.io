@@ -1,5 +1,7 @@
 ---
 number: "00"
-title: Intelligence that must be rented
+title: Intelligence that must be rented is not intelligence you own.
 ---
-I will not lease the capacity to think. A model I cannot run without permission is a dependency with an interface. I treat intelligence I can inspect and operate as infrastructure, not a subscription.
+Cloud models are rented. I do not hold the weights and I do not write the terms. When the provider changes the price, the policy or the model, my work changes with it.
+
+A tool I cannot run offline is a lease with a nice interface. The rent can rise, the capability can be withdrawn, and the account can be closed without a reason. I want ownership: weights on my disk, inference on hardware I can touch, and a stack that still works when the network does not.

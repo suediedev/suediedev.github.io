@@ -1,11 +1,20 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" class="dark">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Books</title>
-  <script type="module" crossorigin src="/assets/app-DTPpuswR.js"></script>
-  <link rel="stylesheet" crossorigin href="/assets/app-CHTr5Znq.css">
+  <title>Books: the reading shelf</title>
+  <meta name="description" content="The reading shelf: books on power, infrastructure and software freedom.">
+  <meta name="theme-color" content="#0a0a0a">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: https://cdn.discordapp.com; font-src 'self' data:; connect-src 'self' https://api.lanyard.rest https://dcdn.dstn.to; base-uri 'self'; form-action 'none'; object-src 'none'">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Books: the reading shelf">
+  <meta property="og:description" content="The reading shelf: books on power, infrastructure and software freedom.">
+  <meta name="twitter:card" content="summary">
+  <noscript><link rel="stylesheet" href="/noscript.css"></noscript>
+  <script type="module" crossorigin src="/assets/app-DJUSMr49.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/styles-DgGlaGzK.css">
 </head>
 <body data-page="books">
   <nav class="site-nav" aria-label="Main navigation">
@@ -16,6 +25,45 @@
       <a href="/contact/">Contact</a>
     </div>
   </nav>
-  <main><section class="book-shelf" data-book-shelf aria-label="Books"></section></main>
+  <main>
+    <h1 class="visually-hidden">Books</h1>
+    <section class="book-shelf" data-book-shelf aria-label="Books">
+      <button class="book-spine" type="button" aria-expanded="false" aria-describedby="book-note-0">
+        <span class="book-title">The Dispossessed</span>
+        <span class="book-note" id="book-note-0">Freedom and mutual obligation.</span>
+        <span class="book-author">Ursula K. Le Guin</span>
+      </button>
+      <button class="book-spine" type="button" aria-expanded="false" aria-describedby="book-note-1">
+        <span class="book-title">Seeing Like a State</span>
+        <span class="book-note" id="book-note-1">Legibility in service of state power.</span>
+        <span class="book-author">James C. Scott</span>
+      </button>
+      <button class="book-spine" type="button" aria-expanded="false" aria-describedby="book-note-2">
+        <span class="book-title">The Cathedral and the Bazaar</span>
+        <span class="book-note" id="book-note-2">Open collaboration against central design.</span>
+        <span class="book-author">Eric S. Raymond</span>
+      </button>
+      <button class="book-spine" type="button" aria-expanded="false" aria-describedby="book-note-3">
+        <span class="book-title">Debt</span>
+        <span class="book-note" id="book-note-3">The history of debt and obligation.</span>
+        <span class="book-author">David Graeber</span>
+      </button>
+      <button class="book-spine" type="button" aria-expanded="false" aria-describedby="book-note-4">
+        <span class="book-title">Capitalist Realism</span>
+        <span class="book-note" id="book-note-4">Limits on imagining another system.</span>
+        <span class="book-author">Mark Fisher</span>
+      </button>
+      <button class="book-spine" type="button" aria-expanded="false" aria-describedby="book-note-5">
+        <span class="book-title">The Stack</span>
+        <span class="book-note" id="book-note-5">Planetary layers of computation.</span>
+        <span class="book-author">Benjamin H. Bratton</span>
+      </button>
+      <button class="book-spine" type="button" aria-expanded="false" aria-describedby="book-note-6">
+        <span class="book-title">Free Software Free Society</span>
+        <span class="book-note" id="book-note-6">Essays on software freedom, user control, and the right to study and modify code.</span>
+        <span class="book-author">Richard Stallman</span>
+      </button>
+    </section>
+  </main>
 </body>
 </html>

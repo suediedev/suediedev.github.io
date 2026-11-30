@@ -1,5 +1,7 @@
 ---
 number: "01"
-title: Against capital that hoards
+title: Against capital that hoards the tools.
 ---
-I stand against capital that hoards the tools and sells access back at a markup. I reject a system that concentrates compute, data, and weights, then calls paid permission access. I want the means of making intelligence inspectable, reproducible, and held by the people who use them.
+The frontier is gated by subscription. Tools that could free people are locked behind payment walls and sold back at a markup.
+
+I refuse to call that progress. Capital does not build intelligence for the many. It builds rent for the few, and it names the rent access. The people who need the tools most are priced out first, and the price is set by those who already hold them.

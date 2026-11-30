@@ -1,5 +1,7 @@
 ---
 number: "06"
-title: Access by intent
+title: Access for those who seek it.
 ---
-I want access for people who seek understanding and accept responsibility for what they do with it. I do not confuse access with indiscriminate release. I build for agency without surrendering judgment.
+Not a free-for-all. Curiosity is the filter.
+
+The person who shows up at two in the morning with real questions earns the tool. The person treating it as a toy gets nothing. This is triage, not elitism. I would rather give a lot to a few who will use it than a little to everyone who will not.

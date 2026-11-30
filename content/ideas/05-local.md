@@ -1,5 +1,7 @@
 ---
 number: "05"
-title: Local models
+title: Local models. Hardware you hold.
 ---
-I run models on hardware I hold and can operate without permission. I keep weights, inference, and data within reach. No cloud, no rent, no gatekeeper.
+No cloud, no rent, no gatekeeper between you and the weights.
+
+If you cannot run it when the network is gone, it was never yours. A terms-of-service update cannot revoke a file on my own disk. I keep the weights, the runtime and the data within reach. Local is slower, smaller and harder, and I choose it anyway. It is the only configuration I trust.
