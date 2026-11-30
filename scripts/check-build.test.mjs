@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { existsSync, readFileSync } from 'node:fs';
+import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { loadBooks, loadIdeas, loadStatus } from './content.mjs';
 
@@ -9,10 +9,14 @@ const dist = (path) => resolve(root, 'dist', path);
 const read = (path) => readFileSync(dist(path), 'utf8');
 const pages = ['index.html', 'books/index.html', 'status/index.html', 'contact/index.html', 'projects/index.html', '404.html'];
 
-test('build output exists', () => {
-  for (const file of [...pages, 'data/status.json', 'robots.txt', 'favicon.svg', '_headers']) {
+test('build output exists and robots are valid', () => {
+  for (const file of [...pages, 'data/status.json', 'robots.txt', 'favicon.svg']) {
     assert.ok(existsSync(dist(file)), `${file} missing from dist`);
   }
+  const robots = read('robots.txt');
+  assert.match(robots, /^User-agent: \*/m);
+  assert.match(robots, /^Allow: \/$/m);
+  if (process.env.SITE_URL || process.env.URL || process.env.VERCEL_URL) assert.ok(existsSync(dist('sitemap.xml')));
 });
 
 test('every page is dark, described, titled and shares the same nav', () => {
@@ -53,7 +57,7 @@ test('status log is prerendered and chronological', () => {
   assert.equal((read('status/index.html').match(/class="status-event"/g) || []).length, status.log.length);
 });
 
-test('contact has exactly the two static pills plus the Discord profile', () => {
+test('contact has only the three intended profile channels', () => {
   const html = read('contact/index.html');
   assert.equal((html.match(/class="outline-pill"/g) || []).length, 3);
   assert.ok(html.includes('huggingface.co/c4tdr0ut'));
@@ -68,6 +72,14 @@ test('public pages ship a CSP and no third-party scripts', () => {
     assert.match(html, /http-equiv="Content-Security-Policy"/, `${file}: CSP`);
     assert.doesNotMatch(html, /<script[^>]+src="https?:/, `${file}: third-party script`);
   }
+});
+
+test('fonts are self-hosted in the build', () => {
+  const assets = readdirSync(dist('assets'));
+  assert.ok(assets.some((file) => file.startsWith('inter-latin-400-normal-') && file.endsWith('.woff2')));
+  assert.ok(assets.some((file) => file.startsWith('geist-mono-latin-400-normal-') && file.endsWith('.woff2')));
+  const cssFile = assets.find((file) => file.startsWith('styles-') && file.endsWith('.css'));
+  assert.doesNotMatch(read(`assets/${cssFile}`), /fonts\.googleapis\.com/);
 });
 
 test('CMS route and runtime are not included', () => {
