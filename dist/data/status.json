@@ -1,0 +1,65 @@
+{
+  "line": "MODEL CATALOG / LAST RELEASE 2026-11-28",
+  "log": [
+    {
+      "timestamp": "2026-06-21T11:18:39Z",
+      "event": "MODEL RELEASED",
+      "detail": "c4tdr0ut/Augmentoolkit-DataSpecialist-v0.1-MXFP8"
+    },
+    {
+      "timestamp": "2026-06-22T18:33:49Z",
+      "event": "MODEL RELEASED",
+      "detail": "c4tdr0ut/Revenant-8B"
+    },
+    {
+      "timestamp": "2026-06-23T10:12:35Z",
+      "event": "MODEL RELEASED",
+      "detail": "c4tdr0ut/Revenant-70B"
+    },
+    {
+      "timestamp": "2026-07-09T19:12:16Z",
+      "event": "MODEL RELEASED",
+      "detail": "c4tdr0ut/Apollyon-24B"
+    },
+    {
+      "timestamp": "2026-07-09T22:32:39Z",
+      "event": "MODEL RELEASED",
+      "detail": "c4tdr0ut/Apollyon-8B"
+    },
+    {
+      "timestamp": "2026-08-11T11:13:23Z",
+      "event": "MODEL RELEASED",
+      "detail": "c4tdr0ut/heli-pretrain"
+    },
+    {
+      "timestamp": "2026-08-11T18:56:30Z",
+      "event": "MODEL RELEASED",
+      "detail": "c4tdr0ut/Helios-7B"
+    },
+    {
+      "timestamp": "2026-11-06T19:52:10Z",
+      "event": "MODEL RELEASED",
+      "detail": "c4tdr0ut/Cerberus-24B"
+    },
+    {
+      "timestamp": "2026-11-23T17:23:48Z",
+      "event": "MODEL RELEASED",
+      "detail": "c4tdr0ut/Llama-3.3-8B-Instruct-apostate"
+    },
+    {
+      "timestamp": "2026-11-23T18:08:29Z",
+      "event": "MODEL RELEASED",
+      "detail": "c4tdr0ut/Llama-3.3-70B-Instruct-apostate"
+    },
+    {
+      "timestamp": "2026-11-27T23:12:15Z",
+      "event": "MODEL RELEASED",
+      "detail": "c4tdr0ut/Tiamat-8B"
+    },
+    {
+      "timestamp": "2026-11-28T16:18:15Z",
+      "event": "MODEL RELEASED",
+      "detail": "c4tdr0ut/distillbanana-krea2-lora"
+    }
+  ]
+}
