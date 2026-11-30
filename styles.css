@@ -416,6 +416,8 @@ main {
   animation: nitro-sheen 7s ease-in-out infinite;
 }
 .nitro-banner.has-image { background-position: center; background-size: cover; animation: none; }
+.nitro-banner-image { position: absolute; inset: 0; display: block; width: 100%; height: 100%; object-fit: cover; }
+.nitro-banner-image[hidden] { display: none; }
 @keyframes nitro-drift { from { background-position: 0% 50%; } to { background-position: 100% 50%; } }
 @keyframes nitro-sheen { 0%, 55% { transform: translateX(-100%); } 100% { transform: translateX(100%); } }
 .nitro-body { padding: 0 var(--space-xl) var(--space-xl); }
